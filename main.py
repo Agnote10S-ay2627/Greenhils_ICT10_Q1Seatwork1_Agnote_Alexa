@@ -22,4 +22,4 @@ display(type(favorite_fruits), target='result')
 display(type(days_of_week), target='result')
 
 #Displaying Variable Data
-document.getElementById('result').innerHTML = f'Hello! My full name is <i>{fullname}</i>. I was born on July 11, 2011, making me {currentage} years old and I am currently {height4}cm tall. My student type is {student_type} as I have been attending OBMC ever since Casa. <br> <br> On a side note, <br> Some countries I would like to visit are Japan, Italy, and China. <br> A few facts about me/things I enjoy are {my_dictionary} <br> My favorite fruits are {favorite_fruits}. <br> The days of the week are {days_of_week}.'
+document.getElementById('result').innerHTML = f'Good day! My full name is <i>{fullname}</i>. I was born on July 11, 2011, making me {currentage} years old and I am currently {height4}cm tall. My student type is {student_type} as I have been attending OBMC ever since Casa. <br> <br> On a side note, <br> Some countries I would like to visit are Japan, Italy, and China. <br> A few facts about me/things I enjoy are {my_dictionary} <br> My favorite fruits are {favorite_fruits}. <br> The days of the week are {days_of_week}.'
